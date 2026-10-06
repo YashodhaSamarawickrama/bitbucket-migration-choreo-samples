@@ -9,7 +9,7 @@ Sample for Hello World web app.
 
 Please refer to the Choreo documentation under the [Develop an Application with Buildpacks](https://wso2.com/choreo/develop-components/deploy-an-application-with-buildpacks) to learn how to deploy the application.
 
-1. Select `Web Application` Card from Component Creation Wizard
+1. Select `Web Application` Card from the Component Creation Wizard
 2. Select `Go` as the buildpack. Fill as follow according to selected Buildpack.
 
     | **Field**             | **Description**                               |
